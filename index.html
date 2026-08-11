@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>情绪打卡站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-top">
+          <div>
+            <p class="eyebrow">每日心情记录</p>
+            <h1>陪伴你的情绪小站</h1>
+            <p class="subtitle">把今天的心情轻轻记下来，让自己被温柔对待。</p>
+          </div>
+          <button id="theme-toggle" class="ghost-btn" type="button" aria-label="切换主题">🌙 深色</button>
+        </div>
+
+        <div id="stats-grid" class="stats-grid"></div>
+      </header>
+
+      <main class="dashboard">
+        <section class="card form-card">
+          <h2>今天的情绪</h2>
+          <div id="mood-options" class="mood-options"></div>
+
+          <label class="field-label" for="note">这一刻想说的话</label>
+          <textarea
+            id="note"
+            rows="4"
+            placeholder="比如：今天有点疲惫，但也想给自己一点温柔。"
+          ></textarea>
+
+          <button id="save-btn">打卡</button>
+          <p id="message" class="message" aria-live="polite"></p>
+        </section>
+
+        <section class="card history-card">
+          <div class="history-header">
+            <h2>最近记录</h2>
+            <span id="count-badge" class="count-badge">0 条</span>
+          </div>
+          <div id="history-list" class="history-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
